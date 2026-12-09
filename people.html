@@ -57,3 +57,87 @@
       if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     });
   </script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>People — Samala Rathan</title>
+  <meta name="description" content="Ph.D. scholars supervised by Dr. Samala Rathan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="site-name" href="./">Samala Rathan</a>
+      <ul class="menu" id="menu">
+        <li><a href="./">Home</a></li>
+        <li><a href="experience">Experience</a></li>
+        <li><a href="research">Research</a></li>
+        <li><a href="publications">Publications</a></li>
+        <li><a href="people" class="active" aria-current="page">People</a></li>
+        <li><a href="teaching">Teaching</a></li>
+        <li><a href="activities">Talks &amp; Events</a></li>
+        <li><a href="service">Service</a></li>
+        <li><a href="resources">NMHCL</a></li>
+      </ul>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <main class="page">
+    <h1>People</h1>
+    <h2>Ph.D. Scholars</h2>
+    <ol class="people">
+      <li><span class="pname">Dr. Lavanya V. Salian</span> (July 2021 – July 2026) <span class="pstat">Ph.D. awarded</span><br>Thesis: Higher-Order Numerical Methods for Korteweg–de Vries type Dispersive Partial Differential Equations</li>
+      <li><span class="pname">Sanjibanee Sudha</span> (July 2021 – present) <span class="pstat">Thesis submitted</span><br>Thesis: Numerical Approximations of Nonlocal Conservation Laws in Traffic Flow Models<br>Co-guide: Dr. C. V. Rao</li>
+      <li><span class="pname">Shipra Mahata</span> (July 2022 – present) <span class="pstat">Ongoing</span><br>Research area: Computational methods for differential equations</li>
+      <li><span class="pname">Sudipta Sahu</span> (December 2022 – present) <span class="pstat">Ongoing</span><br>Research area: Numerical schemes for hyperbolic relaxation models</li>
+      <li><span class="pname">Gorla Shivaji</span> (July 2025 – present) <span class="pstat">Ongoing</span><br>Research area: Numerical methods for differential equations<br>Co-guide: Dr. Hemanth Kumar</li>
+    </ol>
+
+    <h2>Visiting Professors / Postdocs</h2>
+    <ol class="people">
+      <li><span class="pname"><a href="https://janfrie-dev.github.io/home/">Dr. Jan Friedrich</a></span>, RWTH Aachen University, Germany (10 February 2025 – 3 March 2025)</li>
+      <li><span class="pname"><a href="https://janfrie-dev.github.io/home/">Dr. Jan Friedrich</a></span>, RWTH Aachen University, Germany (12 February 2024 – 12 March 2024)</li>
+    </ol>
+
+    <h2>Project JRF</h2>
+    <ol class="people">
+      <li><span class="pname">Sudipta Sahu</span> (September 2022 – February 2025)</li>
+      <li><span class="pname">Shipra Mahata</span> (February 2022 – July 2022)</li>
+    </ol>
+
+    <h2>B.Tech. Thesis Supervision</h2>
+    <ol class="people">
+      <li><span class="pname">Pushpendra Singh Parmar</span> (January 2020 – July 2020)</li>
+      <li><span class="pname">Ankit Kumar</span> (January 2020 – July 2020)</li>
+    </ol>
+
+    <h2>Internship Students</h2>
+    <ol class="people">
+      <li><span class="pname">K. Vindhya Vasini Devi</span>, IIPE Visakhapatnam (April 2020 – August 2020)</li>
+      <li><span class="pname">K. Mukesh Kumar</span>, IIPE Visakhapatnam (April 2020 – August 2020)</li>
+      <li><span class="pname">Deepit Shah</span>, IIPE Visakhapatnam (1 June 2021 – 31 July 2021)</li>
+      <li><span class="pname">K. Sandeep Charan</span>, NIT Trichy (1 June 2021 – 31 July 2021)</li>
+      <li><span class="pname">M. Arunasree</span>, Dr. Harisingh Gour Vishwavidyalaya (a central university), Sagar (July 2025 – September 2025)</li>
+    </ol>
+    <!-- <p class="intro">Publications with my students are listed on the <a href="publications">Publications</a> page.</p-->
+  </main>
+  <footer>© <span class="year"></span> Samala Rathan · Indian Institute of Petroleum and Energy, Visakhapatnam</footer>
+  <script>
+    document.querySelector('.year').textContent = new Date().getFullYear();
+    // Links to other websites open in a new tab
+    document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+      if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+    });
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
