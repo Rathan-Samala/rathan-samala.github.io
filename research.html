@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research — Samala Rathan</title>
+  <meta name="description" content="Research interests and projects of Dr. Samala Rathan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="site-name" href="index.html">Samala Rathan</a>
+      <ul class="menu" id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="research.html" class="active" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="people.html">People</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="activities.html">Talks &amp; Events</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="resources.html">NMHCL</a></li>
+      </ul>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+  <main class="page">
+    <h1>Research Projects</h1>
+    <p class="intro">My research interests are listed on the <a href="index.html">Home</a> page; publications are on the <a href="publications.html">Publications</a> page.</p>
+    <table class="contour">
+      <tr><td class="when">Feb – Jun 2025</td><td><b>Design and development of numerical schemes for nonlocal conservation laws in multi-dimension</b>, with <a href="https://janfrie-dev.github.io/home/">Dr. Jan Friedrich</a>.<br><a href="https://www.igstc.org/home/pecfar2024/call_text">Paired Early Career Fellowship in Applied Research (PECFAR)</a>, <a href="https://www.igstc.org/">Indo-German Science &amp; Technology Centre</a> (IGSTC, BMBF).<br><span class="note">Budget ≈ Rs. 7,26,658 · Status: Completed</span></td></tr>
+      <tr><td class="when">Dec 2021 – Feb 2025</td><td><b>Design and development of numerical schemes for hyperbolic systems of conservation laws</b>.<br>Principal Investigator · Funding agency: NBHM, DAE (3 years).<br><span class="note">Budget ≈ Rs. 18,31,794 · Status: Completed</span></td></tr>
+      <tr><td class="when">Jun 2021 – Jun 2024</td><td><b>Design and analysis of numerical techniques for hyperbolic systems of conservation laws</b>.<br>Principal Investigator · Institute Research Grant (IRG), IIPE Visakhapatnam (3 years).<br><span class="note">Budget ≈ Rs. 8,31,070 · Status: Completed</span></td></tr>
+    </table>
+  </main>
+  <footer>© <span class="year"></span> Samala Rathan · Indian Institute of Petroleum and Energy, Visakhapatnam</footer>
+  <script>
+    document.querySelector('.year').textContent = new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
