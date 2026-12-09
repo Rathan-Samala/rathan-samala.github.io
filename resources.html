@@ -72,3 +72,19 @@
       if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
     });
   </script>
+  <script>
+    // 1) Your own links: remove ".html"   2) Other websites: open in a new tab
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) {
+        a.target = '_blank'; a.rel = 'noopener noreferrer'; return;
+      }
+      var h = a.getAttribute('href');
+      if (h === 'index.html') { a.setAttribute('href', './'); }
+      else if (/^[\w-]+\.html(#.*)?$/.test(h)) { a.setAttribute('href', h.replace('.html', '')); }
+    });
+    // 3) Remove ".html" from the address bar
+    if (/\.html$/.test(location.pathname)) {
+      var p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
+      history.replaceState(null, '', p + location.search + location.hash);
+    }
+  </script>
