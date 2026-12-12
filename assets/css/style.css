@@ -1,9 +1,9 @@
 /* Samala Rathan — site styles */
 *, *::before, *::after { box-sizing: border-box; }
 :root {
-  --bar: #bdbdbd;
-  --bar-text: #212121;
-  --bg: #ffffff;          /* white page background */
+  --bar: #1f4d3a;          /* dark green header */
+  --bar-text: #ffffff;     /* white header text */
+  --bg: #eaf5ec;          /* light green page background */
   --card: #f6f6f6;
   --text: #000000;
   --soft: #000000;
@@ -34,7 +34,7 @@ td.when { text-align: left; hyphens: none; }
 .menu li { text-align: left; }
 .menu a { font-family: var(--head); font-size: 14.5px; color: var(--bar-text); white-space: nowrap; }
 .menu a:hover { text-decoration: none; opacity: .7; }
-.menu a.active { font-weight: 700; }
+.menu a.active { font-weight: 700; border-bottom: 2px solid #9fd8b0; padding-bottom: 3px; }
 .menu-btn { display: none; background: none; border: 0; font-size: 24px; color: var(--bar-text); cursor: pointer; }
 
 /* ---------- Home ---------- */
@@ -126,3 +126,4 @@ footer { text-align: center; color: var(--muted); font-size: 14px; padding: 22px
     white-space: nowrap;
     width: 170px;
     vertical-align: top;
+}
