@@ -15,17 +15,13 @@
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="site-name" href="index.html">Samala Rathan</a>
+      <a class="site-name" href="./">Samala Rathan</a>
       <ul class="menu" id="menu">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="experience.html" class="active" aria-current="page">Experience</a></li>
-        <li><a href="research.html">Research</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="people.html">People</a></li>
-        <li><a href="teaching.html">Teaching</a></li>
-        <li><a href="activities.html">Talks &amp; Events</a></li>
-        <li><a href="service.html">Service</a></li>
-        <li><a href="resources.html">NMHCL</a></li>
+        <li><a href="./">Home</a></li>
+        <li><a href="experience" class="active" aria-current="page">Experience</a></li>
+        <li><a href="research">Research</a></li>
+        <li><a href="people">People</a></li>
+        <li><a href="resources">NMHCL</a></li>
       </ul>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
     </div>
@@ -105,17 +101,7 @@
     document.getElementById('menuBtn').addEventListener('click', function () {
       document.getElementById('menu').classList.toggle('open');
     });
-  </script>
-    <script>
-    // Links to other websites open in a new tab
-    document.querySelectorAll('a[href^="http"]').forEach(function (a) {
-      if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-    });
-  </script>
-</body>
-</html>
-  <script>
-    // 1) Your own links: remove ".html"   2) Other websites: open in a new tab
+    // Your own links: remove ".html";  other websites: open in a new tab
     document.querySelectorAll('a[href]').forEach(function (a) {
       if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) {
         a.target = '_blank'; a.rel = 'noopener noreferrer'; return;
@@ -124,9 +110,11 @@
       if (h === 'index.html') { a.setAttribute('href', './'); }
       else if (/^[\w-]+\.html(#.*)?$/.test(h)) { a.setAttribute('href', h.replace('.html', '')); }
     });
-    // 3) Remove ".html" from the address bar
+    // Remove ".html" from the address bar
     if (/\.html$/.test(location.pathname)) {
       var p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
       history.replaceState(null, '', p + location.search + location.hash);
     }
   </script>
+</body>
+</html>
