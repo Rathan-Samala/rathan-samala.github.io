@@ -332,7 +332,19 @@
     </ul>
   </main>
 
-  <footer>© <span class="year"></span> Samala Rathan</footer>
+   <footer>
+    <style>
+      .visitor-globe { position: relative; width: 48px; height: 48px; margin: 0 auto 6px; overflow: hidden; opacity: .25; transition: opacity .2s; }
+      .visitor-globe:hover { opacity: 1; }
+      .visitor-globe canvas, .visitor-globe img, .visitor-globe iframe, .visitor-globe svg { width: 48px !important; height: 48px !important; }
+      .visitor-globe .visitor-link { position: absolute; inset: 0; z-index: 2; cursor: pointer; }
+    </style>
+    <div class="visitor-globe" title="Visitor map">
+      <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=wRczDcorvg7Bh8z2vH_cr2wUhFbxPxGbticcgCJfOSQ"></script>
+      <a class="visitor-link" href="PASTE-YOUR-STATS-LINK-HERE" target="_blank" rel="noopener noreferrer" aria-label="Visitor map"></a>
+    </div>
+    © <span class="year"></span> Samala Rathan
+  </footer>
   <script>
     document.querySelector('.year').textContent = new Date().getFullYear();
     document.getElementById('menuBtn').addEventListener('click', function () {
