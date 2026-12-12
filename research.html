@@ -4,58 +4,290 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research — Samala Rathan</title>
-  <meta name="description" content="Research interests and projects of Dr. Samala Rathan.">
+  <meta name="description" content="Publications, research projects, invited talks and events of Dr. Samala Rathan.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Section jump links */
+    .pubpage .jump { margin: 0 0 8px; }
+    .pubpage .jump a { margin-right: 14px; font-weight: 600; }
+    .pubpage h2 { margin-top: 36px; scroll-margin-top: 80px; }
+    .pubpage h3 { margin-top: 24px; }
+    /* Numbered publication list: authors, title and details on separate lines */
+    .pubpage .pubs { margin: 0; padding-left: 2.4em; }
+    .pubpage .pubs > li { margin: 0 0 14px; padding-left: 4px; text-align: left; hyphens: none; -webkit-hyphens: none; line-height: 1.35; }
+    .pubpage .pubs > li::marker { font-weight: 700; }
+    .pubpage .pubs li * { text-align: left; hyphens: none; -webkit-hyphens: none; }
+    .pubpage .pubs > li div { line-height: 1.35; margin-top: 0; margin-bottom: 0; }
+    .pubpage .pub-authors { font-weight: 400; }
+    .pubpage .pub-title { font-weight: 700; }
+    .pubpage .pub-venue { font-style: normal; }
+    .pubpage .pub-venue .lk { font-style: normal; white-space: nowrap; margin-left: 2px; }
+  </style>
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="site-name" href="index.html">Samala Rathan</a>
+      <a class="site-name" href="./">Samala Rathan</a>
       <ul class="menu" id="menu">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="research.html" class="active" aria-current="page">Research</a></li>
-        <li><a href="publications.html">Publications</a></li>
-        <li><a href="people.html">People</a></li>
-        <li><a href="teaching.html">Teaching</a></li>
-        <li><a href="activities.html">Talks &amp; Events</a></li>
-        <li><a href="service.html">Service</a></li>
-        <li><a href="resources.html">NMHCL</a></li>
+        <li><a href="./">Home</a></li>
+        <li><a href="experience">Experience</a></li>
+        <li><a href="research" class="active" aria-current="page">Research</a></li>
+        <li><a href="people">People</a></li>
+        <li><a href="resources">NMHCL</a></li>
       </ul>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
     </div>
   </header>
-  <main class="page">
-    <h1>Research Projects</h1>
-    <!-- <p class="intro">My research interests are listed on the <a href="index.html">Home</a> page; publications are on the <a href="publications.html">Publications</a> page.</p>-->
+
+  <main class="page pubpage">
+    <h1>Research</h1>
+    <p class="jump">
+      <a href="#publications">Publications</a>
+      <a href="#projects">Research Projects</a>
+      <a href="#talks">Talks &amp; Events</a>
+    </p>
+
+    <!-- ================= PUBLICATIONS ================= -->
+    <h2 id="publications">Publications</h2>
+    <!--<p class="pub-intro">Oldest first. See also
+      <a href="https://scholar.google.co.in/citations?user=zQgZ18kAAAAJ&amp;hl=en">Google Scholar</a>,
+      <a href="https://orcid.org/0000-0001-7718-7801">ORCID</a> and
+      <a href="https://www.scopus.com/authid/detail.uri?authorId=57193773690">Scopus</a>.</p>-->
+
+    <h3>Journal Publications</h3>
+    <ol class="pubs">
+        <li>
+          <div class="pub-authors">Samala Rathan, G. Naga Raju.</div>
+          <div class="pub-title">An improved non-linear weights for seventh-order weighted essentially non-oscillatory scheme.</div>
+          <div class="pub-venue">Computers &amp; Fluids, 156, 496–514, 2017. <span class="lk">[<a href="https://doi.org/10.1016/j.compfluid.2017.08.023">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">G. Naga Raju, Yogita Rathod, Samala Rathan.</div>
+          <div class="pub-title">Third-order WENO scheme with a new smoothness indicator.</div>
+          <div class="pub-venue">International Journal for Numerical Methods in Fluids, 85(2), 90–112, 2017. <span class="lk">[<a href="https://doi.org/10.1002/fld.4374">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">G. Naga Raju, Yogita Rathod, Samala Rathan.</div>
+          <div class="pub-title">Improved third-order weighted essentially non-oscillatory scheme.</div>
+          <div class="pub-venue">International Journal for Numerical Methods in Fluids, 87(7), 329–342, 2018. <span class="lk">[<a href="https://doi.org/10.1002/fld.4493">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, G. Naga Raju.</div>
+          <div class="pub-title">A modified fifth-order WENO scheme for hyperbolic conservation laws.</div>
+          <div class="pub-venue">Computers &amp; Mathematics with Applications, 75(5), 1531–1549, 2018. <span class="lk">[<a href="https://doi.org/10.1016/j.camwa.2017.11.020">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, G. Naga Raju.</div>
+          <div class="pub-title">Improved weighted ENO scheme based on parameters involved in nonlinear weights.</div>
+          <div class="pub-venue">Applied Mathematics and Computation, 331, 120–129, 2018. <span class="lk">[<a href="https://doi.org/10.1016/j.amc.2018.03.034">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Ashlesha A. Bhise, G. Naga Raju, Samala Rathan, M. Devakar.</div>
+          <div class="pub-title">An efficient hybrid WENO scheme with a problem independent discontinuity locator.</div>
+          <div class="pub-venue">International Journal for Numerical Methods in Fluids, 91(1), 1–28, 2019. <span class="lk">[<a href="https://doi.org/10.1002/fld.4739">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, Rakesh Kumar, Ameya D. Jagtap.</div>
+          <div class="pub-title">L1-type smoothness indicators based WENO scheme for nonlinear degenerate parabolic equations.</div>
+          <div class="pub-venue">Applied Mathematics and Computation, 375, 125112, 2020. <span class="lk">[<a href="https://www.sciencedirect.com/science/article/pii/S0096300320300813">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan.</div>
+          <div class="pub-title">L1-type smoothness indicators based weighted essentially non-oscillatory scheme for Hamilton–Jacobi equations.</div>
+          <div class="pub-venue">International Journal for Numerical Methods in Fluids, 92(12), 1927–1947, 2020. <span class="lk">[<a href="https://doi.org/10.1002/fld.4855">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, G. Naga Raju, Ashlesha A. Bhise.</div>
+          <div class="pub-title">Simple smoothness indicator WENO-Z scheme for hyperbolic conservation laws.</div>
+          <div class="pub-venue">Applied Numerical Mathematics, 157, 255–275, 2020. <span class="lk">[<a href="https://doi.org/10.1016/j.apnum.2020.06.006">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, Biswarup Biswas.</div>
+          <div class="pub-title">Arc-length based WENO scheme for Hamilton–Jacobi equations.</div>
+          <div class="pub-venue">Communications on Applied Mathematics and Computation, 3(3), 481–496, 2021. <span class="lk">[<a href="https://doi.org/10.1007/s42967-020-00091-5">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, Deepit Shah.</div>
+          <div class="pub-title">Construction and comparative study of second order time stepping methods based on IQ and IMQ-RBFs.</div>
+          <div class="pub-venue">International Journal of Applied and Computational Mathematics, 8(4), 203, 2022. <span class="lk">[<a href="https://doi.org/10.1007/s40819-022-01423-0">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, Jiaxi Gu.</div>
+          <div class="pub-title">A sixth-order central WENO scheme for nonlinear degenerate parabolic equations.</div>
+          <div class="pub-venue">Computational and Applied Mathematics, 42, Article 182, 2023. <span class="lk">[<a href="https://doi.org/10.1007/s40314-023-02325-7">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Jan Friedrich, Sanjibanee Sudha, Samala Rathan.</div>
+          <div class="pub-title">Numerical schemes for a class of nonlocal conservation laws: a general approach.</div>
+          <div class="pub-venue">Networks and Heterogeneous Media, 18(3), 1335–1354, 2023. <span class="lk">[<a href="https://www.aimspress.com/article/doi/10.3934/nhm.2023058">Journal</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2302.07724">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Samala Rathan, Deepit Shah, T. Hemanth Kumar, K. Sandeep Charan.</div>
+          <div class="pub-title">Adaptive IQ and IMQ-RBFs for solving initial value problems: Adam–Bashforth and Adam–Moulton methods.</div>
+          <div class="pub-venue">International Journal of Computational Methods, 21(03), 2350032, 2024. <span class="lk">[<a href="https://doi.org/10.1142/s0219876223500329">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Lavanya V. Salian, Rathan Samala.</div>
+          <div class="pub-title">Exponential approximation space reconstruction weighted essentially nonoscillatory scheme for dispersive partial differential equations.</div>
+          <div class="pub-venue">Mathematical Methods in the Applied Sciences, 47(4), 1823–1851, 2024. <span class="lk">[<a href="https://onlinelibrary.wiley.com/doi/10.1002/mma.9720">Journal</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2309.09926">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Shipra Mahata, Samala Rathan, Juan Ruiz Álvarez, Dionisio F. Yáñez.</div>
+          <div class="pub-title">A general correction for numerical integration rules over piece-wise continuous functions.</div>
+          <div class="pub-venue">Journal of Computational and Applied Mathematics, 459, 116378, 2025. <span class="lk">[<a href="https://www.sciencedirect.com/science/article/abs/pii/S0377042724006265">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Arun Govind Neelan, Raimund Bürger, Manoj T. Nair, Samala Rathan.</div>
+          <div class="pub-title">Higher-order conservative discretizations on arbitrary varying non-uniform grids.</div>
+          <div class="pub-venue">Computational and Applied Mathematics, 44, Article 27, 2025. <span class="lk">[<a href="https://doi.org/10.1007/s40314-024-02987-x">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Shipra Mahata, Rathan Samala.</div>
+          <div class="pub-title">Explicit Runge–Kutta methods with multiquadric and inverse multiquadric radial basis functions.</div>
+          <div class="pub-venue">International Journal of Computational Methods, 23(04), 2550071, 2026. <span class="lk">[<a href="https://www.worldscientific.com/doi/10.1142/S0219876225500719">Journal</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2507.14474">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Lavanya V. Salian, Rathan Samala, Rakesh Kumar.</div>
+          <div class="pub-title">Compact finite difference scheme for some Sobolev-type equations with Dirichlet boundary conditions.</div>
+          <div class="pub-venue">Journal of Computational Mathematics, 44(5), 1554–1582, 2026. <span class="lk">[<a href="https://www.global-sci.com/JCM/article/view/23275">Journal</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2411.18445">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Lavanya V. Salian, Rathan Samala, Debojyoti Ghosh.</div>
+          <div class="pub-title">Central compact finite-difference scheme with high spectral resolution for KdV equation.</div>
+          <div class="pub-venue">Numerical Methods for Partial Differential Equations, 42(1), e70060, 2026. <span class="lk">[<a href="https://onlinelibrary.wiley.com/doi/10.1002/num.70060">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Sanjibanee Sudha, Jan Friedrich, Samala Rathan.</div>
+          <div class="pub-title">Convergence of the non-staggered Nessyahu–Tadmor scheme for coupled systems of one-dimensional nonlocal balance laws.</div>
+          <div class="pub-venue">IMA Journal of Numerical Analysis, drag047, 2026. <span class="lk">[<a href="https://doi.org/10.1093/imanum/drag047">Journal</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2501.14425">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Jan Friedrich, Samala Rathan, Sanjibanee Sudha.</div>
+          <div class="pub-title">A note on the central-upwind scheme for nonlocal conservation laws.</div>
+          <div class="pub-venue">SEMA SIMAI Springer Series: Advances in Numerical Methods for Hyperbolic Balance Laws and Related Problems, 2026 (accepted). <span class="lk">[<a href="https://link.springer.com/book/9783032367938">Book</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2512.01344">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Sudipta Sahu, Emanuele Macca, Rathan Samala.</div>
+          <div class="pub-title">Semi-implicit central scheme for hyperbolic systems of balance laws with relaxed source term.</div>
+          <div class="pub-venue">Journal of Computational Physics, 563, 115100, 2026. <span class="lk">[<a href="https://www.sciencedirect.com/science/article/pii/S0021999126004535">Journal</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2510.08134">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Lavanya V. Salian, Vivek S. Yadav, Rathan Samala, Rakesh Kumar.</div>
+          <div class="pub-title">Spectral analysis of higher-order cell-node and central compact finite difference schemes with SSPRK3 time integration for one- and two-dimensional convection-dispersion equations.</div>
+          <div class="pub-venue">Computers and Mathematics with Applications, 220, 19–45, 2026. <span class="lk">[<a href="https://www.sciencedirect.com/science/article/abs/pii/S0898122126003226">Journal</a>]</span> <span class="lk">[<a href="https://arxiv.org/abs/2507.14692">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Rathan Samala, Rakesh Kumar, Lavanya V. Salian.</div>
+          <div class="pub-title">Hybrid LUP-WENO scheme for hyperbolic systems of conservation laws with troubled cell detection.</div>
+          <div class="pub-venue">Physica Scripta, 101, 355209, 2026. <span class="lk">[<a href="https://doi.org/10.1088/1402-4896/ae9efa">Journal</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Sudipta Sahu, Rathan Samala.</div>
+          <div class="pub-title">Semi-implicit finite-volume CSEBT2 scheme for hydrodynamic limits of discrete-velocity kinetic models.</div>
+          <div class="pub-venue">Wave Motion, 149, 103891, 2027. <span class="lk">[<a href="https://doi.org/10.1016/j.wavemoti.2026.103891">Journal</a>]</span></div>
+        </li>
+    </ol>
+
+    <h3>Conference Publications</h3>
+    <ol class="pubs">
+        <li>
+          <div class="pub-authors">Arun G. Neelan, S. Rathan.</div>
+          <div class="pub-title">Triplet order adaptive seventh-order WENO scheme for compressible flows.</div>
+          <div class="pub-venue">Journal of Physics: Conference Series, 2844, 012021, 2024 (5th International Conference on Recent Advancement in Physics Sciences, IOP Publishing). <span class="lk">[<a href="https://doi.org/10.1088/1742-6596/2844/1/012021">Journal</a>]</span></div>
+        </li>
+    </ol>
+
+    <h3>Submitted</h3>
+    <ol class="pubs">
+        <li>
+          <div class="pub-authors">Sanjibanee Sudha, Rathan Samala.</div>
+          <div class="pub-title">Second order finite-volume MUSCL-type numerical approximation for nonlocal conservation laws.</div>
+          <div class="pub-venue">Submitted.</div>
+        </li>
+        <li>
+          <div class="pub-authors">Shipra Mahata, Rathan Samala.</div>
+          <div class="pub-title">Adaptive second order backward time stepping schemes for solving initial value problems.</div>
+          <div class="pub-venue">Submitted.</div>
+        </li>
+        <li>
+          <div class="pub-authors">Sudipta Sahu, Rathan Samala.</div>
+          <div class="pub-title">Integral invariants of Vasudeva Murthy's relaxation systems: analysis and numerical validation.</div>
+          <div class="pub-venue">Submitted. <span class="lk">[<a href="https://arxiv.org/abs/2608.30770">arXiv</a>]</span></div>
+        </li>
+        <li>
+          <div class="pub-authors">Sudipta Sahu, Sanjibanee Sudha, Rathan Samala.</div>
+          <div class="pub-title">Comparative study of central finite volume relaxation type vs ImEx RK2 schemes for second order traffic flow models.</div>
+          <div class="pub-venue">Submitted.</div>
+        </li>
+        <li>
+          <div class="pub-authors">Sudipta Sahu, Rathan Samala.</div>
+          <div class="pub-title">Semi-implicit finite volume central scheme for hyperbolic systems of balance laws with adjustable free parameter approximation to relaxed source term.</div>
+          <div class="pub-venue">Submitted. <span class="lk">[<a href="https://arxiv.org/abs/2611.32305">arXiv</a>]</span></div>
+        </li>
+    </ol>
+
+    <!-- ================= PROJECTS ================= -->
+    <h2 id="projects">Research Projects</h2>
     <table class="contour">
       <tr><td class="when">Feb – Jun 2025</td><td><b>Design and development of numerical schemes for nonlocal conservation laws in multi-dimension</b>, with <a href="https://janfrie-dev.github.io/home/">Dr. Jan Friedrich</a>.<br><a href="https://www.igstc.org/home/pecfar2024/call_text">Paired Early Career Fellowship in Applied Research (PECFAR)</a>, <a href="https://www.igstc.org/">Indo-German Science &amp; Technology Centre</a> (IGSTC, BMBF).<br><span class="note">Budget ≈ Rs. 7,26,658 · Status: Completed</span></td></tr>
       <tr><td class="when">Dec 2021 – Feb 2025</td><td><b>Design and development of numerical schemes for hyperbolic systems of conservation laws</b>.<br>Principal Investigator · Funding agency: NBHM, DAE (3 years).<br><span class="note">Budget ≈ Rs. 18,31,794 · Status: Completed</span></td></tr>
       <tr><td class="when">Jun 2021 – Jun 2024</td><td><b>Design and analysis of numerical techniques for hyperbolic systems of conservation laws</b>.<br>Principal Investigator · Institute Research Grant (IRG), IIPE Visakhapatnam (3 years).<br><span class="note">Budget ≈ Rs. 8,31,070 · Status: Completed</span></td></tr>
     </table>
+
+    <!-- ================= TALKS & EVENTS ================= -->
+    <h2 id="talks">Talks &amp; Events</h2>
+
+    <h3>Invited Talks</h3>
+    <table class="contour">
+      <tr><td class="when">Jul 2026</td><td>“Semi-implicit central scheme for hyperbolic systems of balance laws with relaxed source term”, 4th International Conference on Recent Advances in Applied Mathematics (RAAM-2026), IIT Hyderabad, 6–8 July 2026.</td></tr>
+      <tr><td class="when">Dec 2025</td><td>“Semi-implicit central scheme for hyperbolic systems of balance laws with relaxed source term”, 5th International Conference on Mathematical Modelling, Computational Intelligence Techniques and Renewable Energy (MMCITRE-2025), SPM IIIT Naya Raipur, Chhattisgarh, 10–12 December 2025.</td></tr>
+      <tr><td class="when">Jul 2025</td><td>“Hybrid WENO for solving hyperbolic conservation laws”, Institut für Geometrie und Praktische Mathematik, RWTH Aachen University, Germany, 14 July 2025.</td></tr>
+      <tr><td class="when">Jun 2025</td><td>“Hybridization of a third-order WENO for solving hyperbolic conservation laws”, Institute of Applied Analysis and Numerical Simulation, University of Stuttgart, Germany, 17 June 2025.</td></tr>
+      <tr><td class="when">May 2025</td><td>“Hybridization of a third-order WENO for solving hyperbolic conservation laws”, School of Business Informatics and Mathematics, University of Mannheim, Germany, 27 May 2025.</td></tr>
+      <tr><td class="when">Mar 2025</td><td>“A high-resolution third-order hybrid weighted essentially nonoscillatory scheme for hyperbolic conservation laws”, International Conference on Connecting Theory and Practice in Mathematics, Statistics and Data Science (ICMSD-2025), VIT-AP University with The University of the West Indies, Trinidad and Tobago, 15–17 March 2025.</td></tr>
+      <tr><td class="when">Jan 2025</td><td>“High-resolution third-order hybrid WENO scheme for hyperbolic conservation laws”, 12th National Conference on Mathematical Techniques and Applications (<a href="https://www.srmist.edu.in/events/national-conference-on-mathematical-techniques-and-applications-ncmta-2025/">NCMTA-2025</a>), SRMIST Chennai, 9–10 January 2025.</td></tr>
+      <tr><td class="when">Oct 2023</td><td>“Numerical methods for scalar hyperbolic conservation laws”, workshop on <a href="https://radea2023.in/">Recent Advances in Differential Equations and Applications</a>, VIT-AP University, 27 October 2023.</td></tr>
+      <tr><td class="when">Oct 2018</td><td>“High-resolution shock capturing high-order WENO schemes for hyperbolic conservation laws”, IIT Bombay, 12 October 2018.</td></tr>
+      <tr><td class="when">Jul 2018</td><td>“High-order WENO schemes with variant nonlinear weights for hyperbolic conservation laws”, TIFR-CAM, Bangalore, 25 July 2018.</td></tr>
+    </table>
+
+    <h3>Contributed Conference Talks</h3>
+    <table class="contour">
+      <tr><td class="when">Jul 2026</td><td>“Semi-implicit central scheme for hyperbolic systems of balance laws with relaxed source term”, Numerical Analysis symposium, 41st Annual Conference of the Ramanujan Mathematical Society (RMS-2026), Manipal Institute of Technology Bengaluru, 2–5 July 2026.</td></tr>
+      <tr><td class="when">Jul 2024</td><td>“A high-resolution third-order hybrid WENO scheme for hyperbolic conservation laws”, <a href="https://www.hyp2024.sjtu.edu.cn/">HYP2024</a>, Shanghai, China, 1–5 July 2024.</td></tr>
+      <tr><td class="when">Feb 2024</td><td>“A high-resolution third-order hybrid WENO scheme for solving hyperbolic conservation laws”, <a href="https://conference.iisertvm.ac.in/lacam-24/">Latest Advances in Computational and Applied Mathematics (LACAM-24)</a>, IISER Thiruvananthapuram, 21–24 February 2024.</td></tr>
+      <tr><td class="when">Dec 2016</td><td>“Seventh-order WENO scheme with L<sup>1</sup>-norm type smoothness indicators”, Conference on Latest Advances in Computational and Applied Mathematics, Mahindra École Centrale, Hyderabad, 15–17 December 2016.</td></tr>
+      <tr><td class="when">2015</td><td>“Investigation of weighted essentially non-oscillatory scheme at critical points and near discontinuities”, Conference on Computational PDE, TIFR-CAM, Bengaluru, 2015.</td></tr>
+    </table>
+
+    <h3>Workshops and Lecture Series (as speaker)</h3>
+    <table class="contour">
+      <tr><td class="when">Oct 2026</td><td>Minicourse on “Higher Order Numerical Methods for Hyperbolic Conservation Laws”, Department of Mathematics, IIT Kanpur, 26–30 October 2026 (4 lectures).</td></tr>
+      <tr><td class="when">Jan 2026</td><td>Speaker, 5-day Advanced Workshop on Scientific Machine Learning (AWSciML-2026), Department of Mathematics, SRM Institute of Science and Technology, Chennai, 20–24 January 2026 (3 lectures + 1 tutorial).</td></tr>
+      <tr><td class="when">Dec 2024</td><td>Speaker (5 lectures), NCM ATM workshop on “Numerical Methods for Partial Differential Equations”, IIPE Visakhapatnam, 16–27 December 2024.</td></tr>
+    </table>
+
+    <h3>Workshops, Short Courses and Minisymposia Organised</h3>
+    <table class="contour">
+      <tr><td class="when">Jul 2026</td><td>Organised the minisymposium “Numerical Schemes for Hyperbolic Conservation Laws and Their Related Applications”, 4th International Conference on Recent Advances in Applied Mathematics (RAAM-2026), IIT Hyderabad, 6–8 July 2026.</td></tr>
+      <tr><td class="when">Dec 2024</td><td>Local organiser and speaker (5 lectures), NCM ATM workshop on “Numerical Methods for Partial Differential Equations”, IIPE Visakhapatnam, 16–27 December 2024.</td></tr>
+      <tr><td class="when">Mar 2024</td><td>Convener, Short course in “Applications of Scalar Hyperbolic Conservation Laws”, IIPE Visakhapatnam, 1–5 March 2024.</td></tr>
+      <tr><td class="when">Feb 2020</td><td>Treasurer, four-day workshop on “Research Opportunities in Petroleum, Energy and Natural Gas (ReOPEN)”, IIPE Visakhapatnam, 24–27 February 2020.</td></tr>
+    </table>
   </main>
-  <footer>© <span class="year"></span> Samala Rathan </footer>
+
+  <footer>© <span class="year"></span> Samala Rathan</footer>
   <script>
     document.querySelector('.year').textContent = new Date().getFullYear();
     document.getElementById('menuBtn').addEventListener('click', function () {
       document.getElementById('menu').classList.toggle('open');
     });
-  </script>
-    <script>
-    // Links to other websites open in a new tab
-    document.querySelectorAll('a[href^="http"]').forEach(function (a) {
-      if (a.hostname !== location.hostname) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-    });
-  </script>
-</body>
-</html>
-  <script>
-    // 1) Your own links: remove ".html"   2) Other websites: open in a new tab
+    // Your own links: remove ".html";  other websites: open in a new tab
     document.querySelectorAll('a[href]').forEach(function (a) {
       if (/^https?:$/.test(a.protocol) && a.hostname !== location.hostname) {
         a.target = '_blank'; a.rel = 'noopener noreferrer'; return;
@@ -64,7 +296,11 @@
       if (h === 'index.html') { a.setAttribute('href', './'); }
       else if (/^[\w-]+\.html(#.*)?$/.test(h)) { a.setAttribute('href', h.replace('.html', '')); }
     });
-    // 3) Remove ".html" from the address bar
+    // Remove ".html" from the address bar
     if (/\.html$/.test(location.pathname)) {
       var p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, '');
       history.replaceState(null, '', p + location.search + location.hash);
+    }
+  </script>
+</body>
+</html>
