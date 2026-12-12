@@ -71,8 +71,13 @@
       <p class="quote">“In theory, there is no difference between theory and practice. But in practice, there is.” — Yogi Berra</p>
     </section>
   </div>
-   <footer>
-    <div class="visitor-globe" style="display:flex; justify-content:center; margin:0 auto 10px; max-width:260px;">
+     <footer>
+    <style>
+      .visitor-globe { width: 48px; height: 48px; margin: 0 auto 6px; overflow: hidden; opacity: .25; transition: opacity .2s; }
+      .visitor-globe:hover { opacity: 1; }
+      .visitor-globe canvas, .visitor-globe img, .visitor-globe iframe, .visitor-globe svg { width: 48px !important; height: 48px !important; }
+    </style>
+    <div class="visitor-globe" title="Visitor map">
       <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=wRczDcorvg7Bh8z2vH_cr2wUhFbxPxGbticcgCJfOSQ"></script>
     </div>
     © <span class="year"></span> Samala Rathan
