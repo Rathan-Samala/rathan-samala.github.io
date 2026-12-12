@@ -71,17 +71,26 @@
       <p class="quote">“In theory, there is no difference between theory and practice. But in practice, there is.” — Yogi Berra</p>
     </section>
   </div>
-      <footer>
+        <footer>
     <style>
-      .visitor-globe { position: relative; width: 48px; height: 48px; margin: 0 auto 6px; overflow: hidden; opacity: .25; transition: opacity .2s; }
+      .visitor-globe { width: 48px; height: 48px; margin: 0 auto 6px; overflow: hidden; opacity: .25; transition: opacity .2s; cursor: pointer; }
       .visitor-globe:hover { opacity: 1; }
       .visitor-globe canvas, .visitor-globe img, .visitor-globe iframe, .visitor-globe svg { width: 48px !important; height: 48px !important; }
-      .visitor-globe .visitor-link { position: absolute; inset: 0; z-index: 2; cursor: pointer; }
     </style>
-    <div class="visitor-globe" title="Visitor map">
+    <div class="visitor-globe" id="visitorGlobe" title="Visitor map">
       <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=wRczDcorvg7Bh8z2vH_cr2wUhFbxPxGbticcgCJfOSQ"></script>
-      <a class="visitor-link" href="PASTE-YOUR-STATS-LINK-HERE" target="_blank" rel="noopener noreferrer" aria-label="Visitor map"></a>
     </div>
+    <script>
+      // Any link the visitor globe creates opens in a new tab
+      (function () {
+        var box = document.getElementById('visitorGlobe');
+        function newTab() {
+          box.querySelectorAll('a[href]').forEach(function (a) { a.target = '_blank'; a.rel = 'noopener noreferrer'; });
+        }
+        newTab();
+        new MutationObserver(newTab).observe(box, { childList: true, subtree: true });
+      })();
+    </script>
     © <span class="year"></span> Samala Rathan
   </footer>
   <script>
